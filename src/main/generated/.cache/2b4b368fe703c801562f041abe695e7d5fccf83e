@@ -1,0 +1,5 @@
+// 26.1.2	-999999999-01-01T00:00:00	Armor Reforged/ArmorReforged World Generation
+e88fe76fbea02068371d120ec79ac3290829c3f9 data/armor_reforged/worldgen/configured_feature/jade_geode.json
+5f230e972b1378e23df3c4716190e1b08e4e309f data/armor_reforged/worldgen/configured_feature/rhodonite_geode.json
+2814e3e1f7fc751c72f4282b2347017e012f0e66 data/armor_reforged/worldgen/placed_feature/jade_geode.json
+d2504e026be60c3b391aefbc79bf336cb514ad84 data/armor_reforged/worldgen/placed_feature/rhodonite_geode.json
