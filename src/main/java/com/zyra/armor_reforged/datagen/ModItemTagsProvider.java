@@ -4,8 +4,10 @@ import com.zyra.armor_reforged.item.ModItems;
 import com.zyra.armor_reforged.tags.ModTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
+import net.fabricmc.fabric.api.tag.convention.v2.ConventionalItemTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.ItemTags;
+
 
 
 import java.util.concurrent.CompletableFuture;
@@ -63,6 +65,16 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(ModItems.STEEL_INGOT)
                 .add(ModItems.OCEANIC_INGOT);
 
+
+
+
+        valueLookupBuilder(ModTags.Items.GEMSTONE_CHAMBER_ELIGIBLE)
+                .addOptionalTag(ConventionalItemTags.HUMANOID_ARMORS)
+                .addOptionalTag(ConventionalItemTags.TOOLS)
+                .addOptionalTag(ConventionalItemTags.MELEE_WEAPON_TOOLS)
+                .addOptionalTag(ConventionalItemTags.RANGED_WEAPON_TOOLS)
+                .addOptionalTag(ConventionalItemTags.MINING_TOOL_TOOLS)
+                .addOptionalTag(ConventionalItemTags.SHIELD_TOOLS);
 
 
 

@@ -22,6 +22,7 @@ public class ModItems {
     public static final Item OCEANIC_ESSENCE = registerItem("oceanic_essence", Item::new);
     public static final Item OCEANIC_INGOT = registerItem("oceanic_ingot", Item::new);
     public static final Item OCEANIC_SMITHING_TEMPLATE = registerItem("oceanic_smithing_template", Item::new);
+    public static final Item GEMSTONE_CHAMBER = registerItem("gemstone_chamber", Item::new);
 
 
     public static final Item STEEL_SWORD = registerItem("steel_sword",

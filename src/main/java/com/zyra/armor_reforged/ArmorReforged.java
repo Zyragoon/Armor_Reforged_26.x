@@ -3,6 +3,7 @@ package com.zyra.armor_reforged;
 import com.zyra.armor_reforged.block.ModBlocks;
 import com.zyra.armor_reforged.block.entity.ModBlockEntities;
 
+import com.zyra.armor_reforged.component.ModComponents;
 import com.zyra.armor_reforged.creativemodetab.ModCreativeModeTabs;
 import com.zyra.armor_reforged.item.ArmorSetBonuses;
 import com.zyra.armor_reforged.item.ModArmorSets;
@@ -39,6 +40,7 @@ public class ArmorReforged implements ModInitializer {
 		ModArmorSets.registerSets();
 		ArmorSetBonuses.register();
 		ModLootTableModifiers.modifyLootTables();
+		ModComponents.initialize();
 
 
 

@@ -32,6 +32,7 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.OCEANIC_BLOCK);
         dropSelf(ModBlocks.JADE_CRYSTAL_BLOCK);
         dropSelf(ModBlocks.RHODONITE_CRYSTAL_BLOCK);
+        dropSelf(ModBlocks.JEWELER_TABLE);
 
         add(ModBlocks.JADE_CLUSTER, createMultipleOreDrops(ModBlocks.JADE_CLUSTER,ModItems.JADE_CHUNK,4,4));
         add(ModBlocks.RHODONITE_CLUSTER, createMultipleOreDrops(ModBlocks.RHODONITE_CLUSTER, ModItems.RHODONITE_CHUNK,4,4));

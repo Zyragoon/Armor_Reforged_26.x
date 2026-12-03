@@ -32,6 +32,10 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.RHODONITE_CLUSTER);
 
 
+        valueLookupBuilder(BlockTags.MINEABLE_WITH_AXE)
+                .add(ModBlocks.JEWELER_TABLE);
+
+
         valueLookupBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.RHODONITE_CRYSTAL_BLOCK)
                 .add(ModBlocks.STEEL_BLOCK)
@@ -55,5 +59,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
 
         valueLookupBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.OCEANIC_BLOCK);
+
+
+
     }
 }

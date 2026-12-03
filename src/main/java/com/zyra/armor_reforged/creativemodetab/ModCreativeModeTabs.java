@@ -25,12 +25,14 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.OCEANIC_ESSENCE);
                         output.accept(ModItems.OCEANIC_INGOT);
                         output.accept(ModItems.OCEANIC_SMITHING_TEMPLATE);
+                        output.accept(ModItems.GEMSTONE_CHAMBER);
 
                         output.accept(ModBlocks.STEEL_BLOCK);
                         output.accept(ModBlocks.OCEANIC_BLOCK);
                         output.accept(ModBlocks.RHODONITE_CRYSTAL_BLOCK);
                         output.accept(ModBlocks.JADE_CRYSTAL_BLOCK);
                         output.accept(ModBlocks.ALLOY_SMELTER);
+                        output.accept(ModBlocks.JEWELER_TABLE);
                         output.accept(ModBlocks.BUDDING_JADE);
                         output.accept(ModBlocks.SMALL_JADE_BUD);
                         output.accept(ModBlocks.MEDIUM_JADE_BUD);

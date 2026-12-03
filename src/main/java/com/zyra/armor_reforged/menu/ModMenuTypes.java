@@ -8,10 +8,14 @@ import net.minecraft.world.flag.FeatureFlagSet;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.MenuType;
 
+
 public class ModMenuTypes {
 
     public static final MenuType<AlloySmelterMenu> ALLOY_SMELTER =
             register("alloy_smelter", AlloySmelterMenu::new);
+
+    public static final MenuType<JewelerTableMenu> JEWELER_TABLE =
+            register("jeweler_table",JewelerTableMenu::new);
 
     private static <T extends AbstractContainerMenu> MenuType<T> register(
             String name,

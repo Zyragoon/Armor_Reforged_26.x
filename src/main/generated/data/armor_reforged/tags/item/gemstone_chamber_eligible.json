@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "#c:armors/humanoid",
+      "required": false
+    },
+    {
+      "id": "#c:tools",
+      "required": false
+    },
+    {
+      "id": "#c:tools/melee_weapon",
+      "required": false
+    },
+    {
+      "id": "#c:tools/ranged_weapon",
+      "required": false
+    },
+    {
+      "id": "#c:tools/mining_tool",
+      "required": false
+    },
+    {
+      "id": "#c:tools/shield",
+      "required": false
+    }
+  ]
+}

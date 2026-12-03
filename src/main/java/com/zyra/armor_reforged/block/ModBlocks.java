@@ -5,6 +5,7 @@ import com.zyra.armor_reforged.block.budding.BuddingCrystalBlock;
 import com.zyra.armor_reforged.block.budding.CrystalSet;
 import com.zyra.armor_reforged.block.crystal.CrystalBlock;
 import com.zyra.armor_reforged.block.custom.AlloySmelterBlock;
+import com.zyra.armor_reforged.block.custom.JewelerTableBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -37,6 +38,9 @@ public class ModBlocks {
 
     public static final Block ALLOY_SMELTER = registerBlock("alloy_smelter",
             properties -> new AlloySmelterBlock(properties.strength(3f).requiresCorrectToolForDrops().lightLevel(state -> state.getValue(AlloySmelterBlock.LIT) ? 15:0 ).mapColor(MapColor.COLOR_GRAY)));
+
+    public static final Block JEWELER_TABLE = registerBlock("jeweler_table",
+            properties -> new JewelerTableBlock(properties.strength(3f).requiresCorrectToolForDrops().mapColor(MapColor.COLOR_BROWN).sound(SoundType.WOOD)));
 
 
     private static BlockBehaviour.Properties crystalProperties(

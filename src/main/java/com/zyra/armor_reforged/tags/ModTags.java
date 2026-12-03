@@ -22,6 +22,7 @@ public class ModTags {
 
         public static final TagKey<Item> STEEL_REPAIR = createTag("steel_repair");
         public static final TagKey<Item> OCEANIC_REPAIR = createTag("oceanic_repair");
+        public static final TagKey<Item> GEMSTONE_CHAMBER_ELIGIBLE = createTag("gemstone_chamber_eligible");
 
 
         private static TagKey<Item> createTag(String name) {
