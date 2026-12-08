@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "gemstone_refinement",
+  "ingredients": [
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite",
+    "armor_reforged:flawed_rhodonite"
+  ],
+  "result": {
+    "id": "armor_reforged:fine_rhodonite"
+  }
+}

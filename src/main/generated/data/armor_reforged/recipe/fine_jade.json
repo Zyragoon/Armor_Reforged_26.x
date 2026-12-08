@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "gemstone_refinement",
+  "ingredients": [
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade",
+    "armor_reforged:flawed_jade"
+  ],
+  "result": {
+    "id": "armor_reforged:fine_jade"
+  }
+}

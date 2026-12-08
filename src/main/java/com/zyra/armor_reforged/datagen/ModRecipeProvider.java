@@ -272,6 +272,70 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 AlloySmelterRecipeBuilder.alloySmelterRecipe(RecipeCategory.MISC, Ingredient.of(ModItems.STEEL_INGOT), Ingredient.of(ModItems.OCEANIC_ESSENCE), ModItems.OCEANIC_INGOT)
                         .unlockedBy(getHasName(ModItems.OCEANIC_ESSENCE), has(ModItems.OCEANIC_ESSENCE))
                         .save(output, "armor_reforged:oceanic_ingot_from_alloying_reversed");
+
+
+                shapeless(RecipeCategory.MISC, ModItems.FLAWED_RHODONITE)
+                        .requires(ModItems.RHODONITE_CHUNK, 9)
+                        .unlockedBy(
+                                getHasName(ModItems.RHODONITE_CHUNK),
+                                has(ModItems.RHODONITE_CHUNK)
+                        )
+                        .group("gemstone_refinement")
+                        .save(output, "flawed_rhodonite_from_chunks");
+
+
+                shapeless(RecipeCategory.MISC, ModItems.FINE_RHODONITE)
+                        .requires(ModItems.FLAWED_RHODONITE, 9)
+                        .unlockedBy(getHasName(ModItems.FLAWED_RHODONITE), has(ModItems.FLAWED_RHODONITE))
+                        .group("gemstone_refinement")
+                        .save(output);
+
+                shapeless(RecipeCategory.MISC, ModItems.FLAWLESS_RHODONITE)
+                        .requires(ModItems.FINE_RHODONITE, 9)
+                        .unlockedBy(getHasName(ModItems.FINE_RHODONITE), has(ModItems.FINE_RHODONITE))
+                        .group("gemstone_refinement")
+                        .save(output);
+
+                shapeless(RecipeCategory.MISC, ModItems.PERFECT_RHODONITE)
+                        .requires(ModItems.FLAWLESS_RHODONITE, 9)
+                        .unlockedBy(getHasName(ModItems.FLAWLESS_RHODONITE), has(ModItems.FLAWLESS_RHODONITE))
+                        .group("gemstone_refinement")
+                        .save(output);
+
+
+
+                shapeless(RecipeCategory.MISC, ModItems.FLAWED_JADE)
+                        .requires(ModItems.JADE_CHUNK, 9)
+                        .unlockedBy(
+                                getHasName(ModItems.JADE_CHUNK),
+                                has(ModItems.JADE_CHUNK)
+                        )
+                        .group("gemstone_refinement")
+                        .save(output, "flawed_jade_from_chunks");
+
+                shapeless(RecipeCategory.MISC, ModItems.FINE_JADE)
+                        .requires(ModItems.FLAWED_JADE, 9)
+                        .unlockedBy(getHasName(ModItems.FLAWED_JADE), has(ModItems.FLAWED_JADE))
+                        .group("gemstone_refinement")
+                        .save(output);
+
+                shapeless(RecipeCategory.MISC, ModItems.FLAWLESS_JADE)
+                        .requires(ModItems.FINE_JADE, 9)
+                        .unlockedBy(getHasName(ModItems.FINE_JADE), has(ModItems.FINE_JADE))
+                        .group("gemstone_refinement")
+                        .save(output);
+
+                shapeless(RecipeCategory.MISC, ModItems.PERFECT_JADE)
+                        .requires(ModItems.FLAWLESS_JADE, 9)
+                        .unlockedBy(getHasName(ModItems.FLAWLESS_JADE), has(ModItems.FLAWLESS_JADE))
+                        .group("gemstone_refinement")
+                        .save(output);
+
+
+
+
+
+
             }
         };
     }

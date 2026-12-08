@@ -32,6 +32,7 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createAmethystCluster(ModBlocks.MEDIUM_RHODONITE_BUD);
         blockModelGenerators.createAmethystCluster(ModBlocks.LARGE_JADE_BUD);
         blockModelGenerators.createAmethystCluster(ModBlocks.LARGE_RHODONITE_BUD);
+        blockModelGenerators.createTrivialCube(ModBlocks.GEMSTONE_REFINERY);
 
         blockModelGenerators.createFurnace(ModBlocks.ALLOY_SMELTER, TexturedModel.ORIENTABLE);
 
@@ -49,6 +50,14 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.OCEANIC_INGOT, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.OCEANIC_SMITHING_TEMPLATE, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.GEMSTONE_CHAMBER, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.FLAWED_JADE,ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.FLAWED_RHODONITE,ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.FINE_JADE,ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.FINE_RHODONITE,ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.FLAWLESS_JADE,ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.FLAWLESS_RHODONITE,ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.PERFECT_JADE,ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.PERFECT_RHODONITE,ModelTemplates.FLAT_ITEM);
 
         itemModelGenerators.generateFlatItem(ModItems.STEEL_AXE, ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.STEEL_SWORD, ModelTemplates.FLAT_HANDHELD_ITEM);

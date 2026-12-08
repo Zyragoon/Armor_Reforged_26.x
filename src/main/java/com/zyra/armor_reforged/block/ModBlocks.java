@@ -17,6 +17,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
+import com.zyra.armor_reforged.block.custom.GemstoneRefineryBlock;
 
 import java.util.function.Function;
 
@@ -41,6 +42,9 @@ public class ModBlocks {
 
     public static final Block JEWELER_TABLE = registerBlock("jeweler_table",
             properties -> new JewelerTableBlock(properties.strength(3f).requiresCorrectToolForDrops().mapColor(MapColor.COLOR_BROWN).sound(SoundType.WOOD)));
+
+    public static final Block GEMSTONE_REFINERY =
+            registerBlock("gemstone_refinery", GemstoneRefineryBlock::new);
 
 
     private static BlockBehaviour.Properties crystalProperties(

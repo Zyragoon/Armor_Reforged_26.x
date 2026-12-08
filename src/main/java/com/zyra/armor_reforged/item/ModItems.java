@@ -24,6 +24,16 @@ public class ModItems {
     public static final Item OCEANIC_SMITHING_TEMPLATE = registerItem("oceanic_smithing_template", Item::new);
     public static final Item GEMSTONE_CHAMBER = registerItem("gemstone_chamber", Item::new);
 
+    public static final Item FLAWED_RHODONITE = registerItem("flawed_rhodonite", Item::new);
+    public static final Item FINE_RHODONITE = registerItem("fine_rhodonite", Item::new);
+    public static final Item FLAWLESS_RHODONITE = registerItem("flawless_rhodonite", Item::new);
+    public static final Item PERFECT_RHODONITE = registerItem("perfect_rhodonite", Item::new);
+
+    public static final Item FLAWED_JADE = registerItem("flawed_jade", Item::new);
+    public static final Item FINE_JADE = registerItem("fine_jade", Item::new);
+    public static final Item FLAWLESS_JADE = registerItem("flawless_jade", Item::new);
+    public static final Item PERFECT_JADE = registerItem("perfect_jade", Item::new);
+
 
     public static final Item STEEL_SWORD = registerItem("steel_sword",
             properties -> new Item(properties.sword(ModToolMaterials.STEEL, 3f,-2.4f)));

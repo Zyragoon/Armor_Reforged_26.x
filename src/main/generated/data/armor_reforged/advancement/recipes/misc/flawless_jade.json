@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_fine_jade": {
+      "conditions": {
+        "items": [
+          {
+            "items": "armor_reforged:fine_jade"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "armor_reforged:flawless_jade"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_fine_jade"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "armor_reforged:flawless_jade"
+    ]
+  }
+}

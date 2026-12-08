@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "gemstone_refinement",
+  "ingredients": [
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk",
+    "armor_reforged:jade_chunk"
+  ],
+  "result": {
+    "id": "armor_reforged:flawed_jade"
+  }
+}
