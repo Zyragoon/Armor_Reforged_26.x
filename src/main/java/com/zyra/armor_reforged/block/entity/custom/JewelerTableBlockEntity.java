@@ -39,12 +39,16 @@ public class JewelerTableBlockEntity extends BlockEntity
         return items;
     }
 
+
+
     @Override
     public void setItem(int slot, ItemStack stack) {
         items.set(slot, stack);
         updateResult();
         setChanged();
     }
+
+
 
 
     @Override
@@ -94,7 +98,8 @@ public class JewelerTableBlockEntity extends BlockEntity
                 this,
                 level != null
                         ? net.minecraft.world.inventory.ContainerLevelAccess.create(level, worldPosition)
-                        : net.minecraft.world.inventory.ContainerLevelAccess.NULL
+                        : net.minecraft.world.inventory.ContainerLevelAccess.NULL,
+                this
         );
     }
 

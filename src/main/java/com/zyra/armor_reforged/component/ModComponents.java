@@ -7,6 +7,8 @@ import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.resources.Identifier;
+import com.mojang.serialization.Codec;
+import java.util.List;
 
 public class ModComponents {
 
@@ -22,6 +24,27 @@ public class ModComponents {
                             .networkSynchronized(ByteBufCodecs.VAR_INT)
                             .build()
             );
+
+
+    public static final DataComponentType<List<String>> INSERTED_GEMSTONES =
+            Registry.register(
+                    BuiltInRegistries.DATA_COMPONENT_TYPE,
+                    Identifier.fromNamespaceAndPath(
+                            ArmorReforged.MOD_ID,
+                            "inserted_gemstones"
+                    ),
+                    DataComponentType.<List<String>>builder()
+                            .persistent(Codec.list(Codec.STRING))
+                            .networkSynchronized(
+                                    ByteBufCodecs.STRING_UTF8.apply(
+                                            ByteBufCodecs.list()
+                                    )
+                            )
+                            .build()
+            );
+
+
+
 
     public static void initialize() {
     }

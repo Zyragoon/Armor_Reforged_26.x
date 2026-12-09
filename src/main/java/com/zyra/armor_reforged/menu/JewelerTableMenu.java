@@ -12,10 +12,12 @@ import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
+
 public class JewelerTableMenu extends AbstractContainerMenu {
 
     private final Container container;
     private final ContainerLevelAccess access;
+    private final JewelerTableBlockEntity blockEntity;
 
     // Client-side constructor
     public JewelerTableMenu(int containerId, Inventory playerInventory) {
@@ -23,7 +25,8 @@ public class JewelerTableMenu extends AbstractContainerMenu {
                 containerId,
                 playerInventory,
                 new SimpleContainer(JewelerTableBlockEntity.SLOT_COUNT),
-                ContainerLevelAccess.NULL
+                ContainerLevelAccess.NULL,
+                null
         );
     }
 
@@ -32,12 +35,14 @@ public class JewelerTableMenu extends AbstractContainerMenu {
             int containerId,
             Inventory playerInventory,
             Container container,
-            ContainerLevelAccess access
+            ContainerLevelAccess access,
+            JewelerTableBlockEntity blockEntity
     ) {
         super(ModMenuTypes.JEWELER_TABLE, containerId);
 
         this.container = container;
         this.access = access;
+        this.blockEntity = blockEntity;
 
         // Equipment input
         addSlot(new Slot(container, 0, 44, 35));
@@ -81,9 +86,15 @@ public class JewelerTableMenu extends AbstractContainerMenu {
             }
         });
 
+        // Gemstone slots
+        addSlot(new GemstoneInventorySlot(container, 0, 8, 17));
+        addSlot(new GemstoneInventorySlot(container, 1, 8, 35));
+        addSlot(new GemstoneInventorySlot(container, 2, 8, 53));
+
         // Player inventory
         addStandardInventorySlots(playerInventory, 8, 84);
     }
+
 
     @Override
     public ItemStack quickMoveStack(Player player, int slotIndex) {
