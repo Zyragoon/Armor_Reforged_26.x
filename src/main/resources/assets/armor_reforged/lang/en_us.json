@@ -18,6 +18,7 @@
   "block.armor_reforged.rhodonite_crystal_block": "Block of Rhodonite",
   "block.armor_reforged.jade_crystal_block": "Block of Jade",
   "block.armor_reforged.alloy_smelter": "Alloy Smelter",
+  "block.armor_reforged.gemstone_refinery": "Gemstone Refinery",
   "block.armor_reforged.jeweler_table": "Jeweler Table",
   "item.armor_reforged.oceanic_essence": "Oceanic Essence",
   "item.armor_reforged.oceanic_ingot": "Oceanic Ingot",
@@ -38,7 +39,14 @@
   "block.armor_reforged.small_jade_bud": "Small Jade Bud",
   "block.armor_reforged.small_rhodonite_bud": "Small Rhodonite Bud",
   "item.armor_reforged.gemstone_chamber": "Gemstone Chamber",
-
+  "item.armor_reforged.flawed_rhodonite": "Flawed Rhodonite",
+  "item.armor_reforged.fine_rhodonite": "Fine Rhodonite",
+  "item.armor_reforged.flawless_rhodonite": "Flawless Rhodonite",
+  "item.armor_reforged.perfect_rhodonite": "Perfect Rhodonite",
+  "item.armor_reforged.flawed_jade": "Flawed Jade",
+  "item.armor_reforged.fine_jade": "Fine Jade",
+  "item.armor_reforged.flawless_jade": "Flawless Jade",
+  "item.armor_reforged.perfect_jade": "Perfect Jade",
 
 
 

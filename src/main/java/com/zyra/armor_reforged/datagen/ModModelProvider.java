@@ -33,6 +33,7 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createAmethystCluster(ModBlocks.LARGE_JADE_BUD);
         blockModelGenerators.createAmethystCluster(ModBlocks.LARGE_RHODONITE_BUD);
         blockModelGenerators.createTrivialCube(ModBlocks.GEMSTONE_REFINERY);
+        blockModelGenerators.createTrivialCube(ModBlocks.JEWELER_TABLE);
 
         blockModelGenerators.createFurnace(ModBlocks.ALLOY_SMELTER, TexturedModel.ORIENTABLE);
 

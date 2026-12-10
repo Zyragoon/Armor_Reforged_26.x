@@ -19,13 +19,25 @@ public class ModCreativeModeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.STEEL_INGOT);
                         output.accept(ModItems.STEEL_NUGGET);
-                        output.accept(ModItems.JADE_CHUNK);
-                        output.accept(ModItems.RHODONITE_CHUNK);
+
+
                         output.accept(ModItems.IRON_PLATE);
                         output.accept(ModItems.OCEANIC_ESSENCE);
                         output.accept(ModItems.OCEANIC_INGOT);
                         output.accept(ModItems.OCEANIC_SMITHING_TEMPLATE);
                         output.accept(ModItems.GEMSTONE_CHAMBER);
+
+                        output.accept(ModItems.JADE_CHUNK);
+                        output.accept(ModItems.FLAWED_JADE);
+                        output.accept(ModItems.FINE_JADE);
+                        output.accept(ModItems.FLAWLESS_JADE);
+                        output.accept(ModItems.PERFECT_JADE);
+                        
+                        output.accept(ModItems.RHODONITE_CHUNK);
+                        output.accept(ModItems.FLAWED_RHODONITE);
+                        output.accept(ModItems.FINE_RHODONITE);
+                        output.accept(ModItems.FLAWLESS_RHODONITE);
+                        output.accept(ModItems.PERFECT_RHODONITE);
 
                         output.accept(ModBlocks.STEEL_BLOCK);
                         output.accept(ModBlocks.OCEANIC_BLOCK);
